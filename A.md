@@ -10,6 +10,6 @@ Please do not install if you don't want to be an early tester.
 Current focus in on _enabling_ functionality, not limiting, so you play in _God Mode_ which lets
 you see everything, build unlimited ships, etc. Eventually, your expansion will be constraint.
 
-[Tutorial][https://github.com/perrochon/gb/blob/master/TUTORIAL.md]
+[Tutorial](https://github.com/perrochon/gb/blob/master/TUTORIAL.md)
 
 
